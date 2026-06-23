@@ -1,0 +1,11 @@
+raw/
+trimmed/
+qc/
+accessions.txt
+*.fastq
+*.fastq.gz
+*.bam
+*.sam
+.snakemake/
+.DS_Store
+

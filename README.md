@@ -30,4 +30,4 @@ snakemake --cores 8
 ## Configuration
 Edit `config.yaml` to set your BioProject ID, email, and adapters path. There is currently a placeholder accession number for the BioProject, email, and adapters (Luminex based adapters).
 
-# Ignore .DS_Store
+(Ignore .DS_Store)
